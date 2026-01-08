@@ -31,11 +31,8 @@ I am a Computer Science student (6th Semester) with a strong focus on building d
 
 ### 📊 GitHub Stats
 
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=abdulsamad100&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Abdul Samad's Stats" />
-<br/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdulsamad100&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
-</div>
+![Abdul Samad's Stats](https://github-readme-stats.vercel.app/api?username=abdulsamad100&show_icons=true&theme=radical&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abdulsamad100&layout=compact&theme=radical&hide_border=true)
 
 ---
 
