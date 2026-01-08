@@ -1,6 +1,6 @@
 # Hi there, I'm Abdul Samad! 👋
 
-### ⚛️ React.js Specialist & Aspiring MERN Stack Developer
+### ⚛️ React.js Specialist & Aspiring WEB Developer
 I am a Computer Science student (6th Semester) with a strong focus on building dynamic, component-based web applications. I have deep knowledge of **React.js** architecture, hooks, and state management, and I am currently expanding my backend skills with Node.js and Firebase.
 
 - ⚛️ My strong suit is **React.js (Functional Components & Hooks)**
