@@ -29,14 +29,6 @@ I am a Computer Science student (6th Semester) with a strong focus on building d
 
 ---
 
-### 📊 GitHub Stats
-
-![GitHub Streak](https://streak-stats.demolab.com?user=abdulsamad100&theme=radical&hide_border=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=abdulsamad100&layout=compact&theme=radical&hide_border=true)
-
----
-
 ### 📫 Connect with Me
 <a href="mailto:samadjs100@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me" />
